@@ -1,0 +1,1 @@
+Welcome to the sh3proxy wiki!
