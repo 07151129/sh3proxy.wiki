@@ -38,6 +38,12 @@ kinds of animation less smooth due to the reason described above.
 
 Alternatively, there is still CapFPS option to support older configurations.
 
+**Why is this not an issue on PS2?**
+
+PS2 version runs at 60 (or 50, depending on interlacing) FPS. The rendering resolution is hardcoded
+and is small enough for the console to stably maintain the desired framerate. Therefore, there is no
+lag compensation needed.
+
 **Can there potentially be a better fix?**
 
 Yes: the code for the animations in questions can be rewritten to work with non-integral speed.
