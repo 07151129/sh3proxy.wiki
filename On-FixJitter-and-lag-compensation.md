@@ -40,7 +40,7 @@ Alternatively, there is still CapFPS option to support older configurations.
 
 **Why is this not an issue on PS2?**
 
-PS2 version runs at 60 (or 50, depending on interlacing) FPS. The rendering resolution is hardcoded
+PS2 version runs at 60 (or 50, depending on whether NTSC or PAL is used) FPS. The rendering resolution is hardcoded
 and is small enough for the console to stably maintain the desired framerate. Therefore, there is no
 lag compensation needed.
 
